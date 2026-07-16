@@ -1,0 +1,12 @@
+<resources>
+    <color name="primary">#A43A56</color>
+    <color name="primary_dark">#7C263F</color>
+    <color name="accent">#E3A83B</color>
+    <color name="surface">#FFF9F5</color>
+    <color name="card">#FFFFFFFF</color>
+    <color name="text_primary">#2E2528</color>
+    <color name="text_secondary">#75676C</color>
+    <color name="divider">#EADDE0</color>
+    <color name="success">#347A57</color>
+</resources>
+
